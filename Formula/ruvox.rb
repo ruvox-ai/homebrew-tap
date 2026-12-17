@@ -2,10 +2,10 @@
 # release (release.yml, job tap). Do not edit: the next release overwrites it.
 class Ruvox < Formula
   desc "Install and operate ruvox on Kubernetes or a Linux Docker host"
-  homepage "https://www.npmjs.com/package/@ruvox/install"
-  url "https://registry.npmjs.org/@ruvox/install/-/install-0.3.0.tgz"
-  version "0.3.0"
-  sha256 "6b0505809d59412d3f254c938c8517f4666cd6a43a614bf3d13ab84c5716cf32"
+  homepage "https://www.npmjs.com/package/ruvox"
+  url "https://registry.npmjs.org/ruvox/-/ruvox-0.4.0.tgz"
+  version "0.4.0"
+  sha256 "1c6f82c969b4150fa1c3c9ddf39c9fba579c22dd4770ddf752ec19aa60dbcb80"
   license :cannot_represent
 
   depends_on "node"
@@ -16,6 +16,6 @@ class Ruvox < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/ruvox-install --version")
+    assert_match version.to_s, shell_output("#{bin}/ruvox --version")
   end
 end
